@@ -48,6 +48,10 @@ a:hover{color:var(--ink)}
 .hero h1{margin:16px auto 0;font-size:var(--h1);color:var(--ink)}
 .hero h1 span{display:block;text-wrap:balance}
 .soon{display:inline-block;margin-top:24px;padding:8px 24px;background:var(--slip);color:var(--pencil);font:clamp(1.25rem,1rem + 1.5vw,1.625rem)/1.4 Loose,cursive;white-space:nowrap;box-shadow:0 2px 6px #0e3f4433}
+.mac{margin-top:16px}
+.mac a{position:relative;z-index:0;display:inline-block;padding:0 24px;line-height:48px;background:var(--paper);border-radius:24px;color:var(--ink);text-decoration:none}
+.mac a.drawn{background:none}
+.mac a:hover{text-decoration:underline;text-decoration-color:var(--teal);text-decoration-thickness:3px}
 .still-btn{position:absolute;right:24px;bottom:24px;height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--paper);color:var(--ink);font:inherit;font-size:.9375rem;cursor:pointer}
 .still-btn:hover{background:var(--wash)}
 
